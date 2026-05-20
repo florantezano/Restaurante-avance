@@ -1,0 +1,12 @@
+Coloca aqui estos 3 archivos JAR:
+
+1. mysql-connector-j-8.3.0.jar
+   https://repo1.maven.org/maven2/com/mysql/mysql-connector-j/8.3.0/mysql-connector-j-8.3.0.jar
+
+2. jakarta.servlet.jsp.jstl-api-3.0.0.jar
+   https://repo1.maven.org/maven2/jakarta/servlet/jsp/jstl/jakarta.servlet.jsp.jstl-api/3.0.0/jakarta.servlet.jsp.jstl-api-3.0.0.jar
+
+3. jakarta.servlet.jsp.jstl-3.0.1.jar
+   https://repo1.maven.org/maven2/org/glassfish/web/jakarta.servlet.jsp.jstl/3.0.1/jakarta.servlet.jsp.jstl-3.0.1.jar
+
+En NetBeans: Properties -> Libraries -> Add JAR/Folder
