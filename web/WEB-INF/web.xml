@@ -8,10 +8,11 @@
     <display-name>Restaurante</display-name>
 
     <listener>
-        <listener-class>util.AppContextListener</listener-class>
+        <listener-class>config.AppContextListener</listener-class>
     </listener>
 
     <welcome-file-list>
+        <welcome-file>login.jsp</welcome-file>
         <welcome-file>index.jsp</welcome-file>
     </welcome-file-list>
 
